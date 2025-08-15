@@ -11,24 +11,6 @@ Technologies : Python, pandas, scikit-learn, XGBoost/RandomForest, SHAP, Streaml
 
 Contraintes : Respect de la vie privée, pipeline robuste et modulable pour de nouvelles données, métriques R² ≥ 0.85.
 
-## Structure du projet
-Project_TeenPhoneAddiction/
-│
-├─ data/
-│   ├─ teen_phone_addiction.csv        # Dataset original
-│   └─ data_clean.csv                  # Dataset pré-traité
-│
-├─ models/
-│   └─ addiction_model.pkl             # Pipeline ML sauvegardé
-│
-├─ notebooks/
-│   └─ Teen_Addiction_EDA_ML.ipynb    # Notebook complet EDA, preprocessing, ML
-│
-├─ src/
-│   └─ utils.py                        # Fonctions utilitaires (préprocessing, prediction)
-│
-├─ app.py                              # Streamlit interactive app
-└─ README.md
 
 ## 🛠 Pipeline Machine Learning
 
@@ -64,12 +46,15 @@ Project_TeenPhoneAddiction/
 
 Installer les dépendances :
 
+```
 pip install pandas numpy scikit-learn shap streamlit joblib
+```
 
 
 Lancer l’app :
-
+```
 streamlit run app.py
+```
 
 
 Remplir les informations principales (âge, sexe, grade scolaire, utilisation du téléphone, etc.)
